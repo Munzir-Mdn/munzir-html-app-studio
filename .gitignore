@@ -1,0 +1,8 @@
+.dart_tool/
+.packages
+build/
+.flutter-plugins*
+.idea/
+*.jks
+key.properties
+.env
