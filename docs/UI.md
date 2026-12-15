@@ -1,0 +1,2 @@
+# UI/UX
+Material 3 teal seed, light/dark/system. Project screen: title, theme menu, empty state, import FAB, cards with name and delete. Import uses OS picker, progress bar and error snackbar. Runner: title, reload and full-screen; full-screen hides toolbar and retains exit control. Delete uses confirmation. English labels chosen for developer portfolio; localization deferred. Test accessibility with TalkBack/VoiceOver, large text and contrast on both themes.
