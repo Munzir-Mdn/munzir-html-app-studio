@@ -1,0 +1,3 @@
+# Architecture
+File picker → ProjectStore → staging directory → validation → project directory → Flutter project list → InAppWebView (Android WebView / iOS WKWebView).
+Data: project directory name contains sanitized original name plus unique ID; index.html is entrypoint. SharedPreferences stores theme. Filesystem is source of truth; no SQLite required. Staging cleanup on handled failures; abrupt termination may leave hidden staging folders. No backend. Runner uses file URLs and platform-specific network restrictions; this is not a proven per-project security boundary. Future production architecture should use isolated origins and a strictly scoped asset handler rather than general file access.
